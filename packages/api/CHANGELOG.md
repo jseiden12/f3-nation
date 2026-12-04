@@ -1,5 +1,29 @@
 # Changelog
 
+## [0.20.0](https://github.com/F3-Nation/f3-nation/compare/pkg-api@0.19.1...pkg-api@0.20.0) (2026-12-04)
+
+
+### Features
+
+* **api,slackbot:** save Slack profile edits through the API as the member ([#1873](https://github.com/F3-Nation/f3-nation/issues/1873)) ([0755664](https://github.com/F3-Nation/f3-nation/commit/07556647a93e468b2277ae34aae0d4c2c05215be))
+* **db:** add a CLI that repairs future dates that drifted from their series ([#1915](https://github.com/F3-Nation/f3-nation/issues/1915)) ([722e00f](https://github.com/F3-Nation/f3-nation/commit/722e00f3b138288f2aab70bf14f3d1575c6ecd7f))
+
+
+### Bug Fixes
+
+* **api:** remove test:org-hierarchy script pointing at a missing file ([#1967](https://github.com/F3-Nation/f3-nation/issues/1967)) ([#1968](https://github.com/F3-Nation/f3-nation/issues/1968)) ([6cb4046](https://github.com/F3-Nation/f3-nation/commit/6cb40466224d0af1f340e6b23c56916e8cfccac7))
+* **slackbot:** clear explicitly emptied AO descriptions ([#1958](https://github.com/F3-Nation/f3-nation/issues/1958)) ([ee7aa87](https://github.com/F3-Nation/f3-nation/commit/ee7aa8771f78d5277bfd1e8662840453fd482275))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @acme/auth bumped to 0.3.3
+    * @acme/db bumped to 0.13.1
+    * @acme/logger bumped to 0.4.0
+    * @acme/validators bumped to 0.6.2
+
 ## [0.19.1](https://github.com/F3-Nation/f3-nation/compare/pkg-api@0.19.0...pkg-api@0.19.1) (2026-12-01)
 
 

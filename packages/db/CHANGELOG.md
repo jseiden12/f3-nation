@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.13.1](https://github.com/F3-Nation/f3-nation/compare/pkg-db@0.13.0...pkg-db@0.13.1) (2026-12-04)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @acme/logger bumped to 0.4.0
+
 ## [0.13.0](https://github.com/F3-Nation/f3-nation/compare/pkg-db@0.12.0...pkg-db@0.13.0) (2026-11-29)
 
 
